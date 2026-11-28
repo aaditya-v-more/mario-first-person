@@ -40,11 +40,11 @@ function CreatorLinks() {
         <a href="https://www.linkedin.com/in/aadityavmore/">LinkedIn</a>
       </div>
       <a
-        href="https://play.aadityamore.com/"
+        href="https://aadityamore.com/projects/mario/"
         data-collection-return
         style={{ minHeight: 44, padding: '6px 0' }}
       >
-        ← Back to Play
+        ← About this game
       </a>
     </nav>
   );

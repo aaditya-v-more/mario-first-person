@@ -94,7 +94,7 @@ Starting or resuming from a game button requests fullscreen when supported. If t
 
 ## Vercel
 
-The Git-linked Vercel project `mario-first-person` publishes successful pushes to `main` using `vercel.json`. The canonical game address is `https://play.aadityamore.com/mario/`; Play forwards that path to the live independent deployment. The source owns canonical metadata, the menu-only Back to Play link, and `THIRD_PARTY_LICENSES.txt`.
+The Git-linked Vercel project `mario-first-person` publishes successful pushes to `main` using `vercel.json`. The canonical game address is `https://play.aadityamore.com/mario/`; Play forwards that path to the live independent deployment. The source owns canonical metadata, the menu-only link back to the game's portfolio page (`https://aadityamore.com/projects/mario/`), and `THIRD_PARTY_LICENSES.txt`.
 
 `npm run build:vercel` creates `vercel-dist/index.html`, `/mario.html`, the favicon and license notices. Asset URLs remain relative so the standalone root and forwarded Play path both work. Verify the exact pushed commit reaches production; no manual portfolio copy is needed.
 
