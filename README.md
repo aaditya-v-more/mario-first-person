@@ -90,7 +90,7 @@ The game fits portrait, landscape and short screens, including safe-area insets.
 
 Starting or resuming with a mouse or keyboard focuses the canvas and requests native mouse capture immediately, before requesting fullscreen. Escape releases capture and pauses; Resume requests it again. Touch gestures keep drag-to-look controls. If a browser refuses capture, clicking the game retries and drag/arrow-key look remains available.
 
-Starting or resuming from a game button requests fullscreen when supported. If the browser declines, play continues in the tab. Leaving fullscreen disables automatic entry for this page session; use the toolbar button to enter again. Creator links and Back to Play remain inside menus and never overlay active play.
+Starting or resuming from a game button requests fullscreen when supported. If the browser declines, play continues in the tab. Leaving fullscreen disables automatic entry for this page session; use the toolbar button to enter again. Creator links and the link back to the game's portfolio page remain inside menus and never overlay active play.
 
 ## Vercel
 
